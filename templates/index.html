@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Prediction</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f2f2f2; text-align: center; }
+        .container { background-color: white; padding: 30px; margin: 50px auto; width: 400px; border-radius: 10px; box-shadow: 0px 0px 10px gray; }
+        input { width: 80%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; border-radius: 5px; border: none; background-color: #4CAF50; color: white; font-size: 16px; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Diabetes Prediction Form</h2>
+        <form action="/predict" method="post">
+            <input type="number" step="any" name="Pregnancies" placeholder="Pregnancies" required><br>
+            <input type="number" step="any" name="Glucose" placeholder="Glucose Level" required><br>
+            <input type="number" step="any" name="BloodPressure" placeholder="Blood Pressure" required><br>
+            <input type="number" step="any" name="SkinThickness" placeholder="Skin Thickness" required><br>
+            <input type="number" step="any" name="Insulin" placeholder="Insulin" required><br>
+            <input type="number" step="any" name="BMI" placeholder="BMI" required><br>
+            <input type="number" step="any" name="DiabetesPedigreeFunction" placeholder="Diabetes Pedigree Function" required><br>
+            <input type="number" step="any" name="Age" placeholder="Age" required><br>
+            <button type="submit">Predict</button>
+        </form>
+    </div>
+</body>
+</html>
